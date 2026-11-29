@@ -16,6 +16,8 @@
 
 ## 🧩 LeetCode & Coding Tests
 
-- **[LeetCode - Database](https://github.com/cesartomita/leetcode-database)** — Resoluções de problemas de banco de dados.
-- **[LeetCode - SQL 50](https://github.com/cesartomita/leetcode-sql-50)** — Soluções da trilha *Crack SQL Interview in 50 Qs*.
-- **[HackerRank - SQL](https://github.com/cesartomita/hackerrank-sql)** — Exercícios resolvidos da trilha de SQL.
+| Repositório | Descrição |
+| :--- | :--- |
+| **[LeetCode - Database](https://github.com/cesartomita/leetcode-database)** | Resoluções de problemas de banco de dados. |
+| **[LeetCode - SQL 50](https://github.com/cesartomita/leetcode-sql-50)** | Soluções da trilha *Crack SQL Interview in 50 Qs*. |
+| **[HackerRank - SQL](https://github.com/cesartomita/hackerrank-sql)** | Exercícios resolvidos da trilha de SQL. |
